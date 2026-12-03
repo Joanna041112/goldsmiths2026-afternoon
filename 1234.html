@@ -1,0 +1,39 @@
+<html xmlns="http://www.w3.org/1999/html">
+<head>
+ <style>
+    </style>
+ <script>
+
+    function init(){
+      //alert('gdgdg');
+
+      var myCanvas= document.getElementById("myCanvas");
+      var myCanvasContext = myCanvas.getContext("2d");
+      var myImage= document.getElementById("myImage");
+
+      var newImages= new Image();//new image.... NO pixels....
+
+      newImage.onload = function(){
+           myCanvasContext.drawImage(newImages,0,0,10,10);
+     }
+
+     newImage.scr=myImage.scr;
+    }
+
+  </script>
+</head>
+<body onload="init()">
+<!--<a-scene>-->
+<!-- <a-box position="-1 0.5 -3" rotation="0 45 0" color="#0000ff"></a-box>&ndash;&gt;-->
+<!--  <a-box position="-1 3 -3" rotation="0 45 0" color="#4CC3D9"></a-box>&ndash;&gt;-->
+<!-- <a-sphere position="3 1.25 -5" radius="1.25" color="#ffff00"></a-sphere>&ndash;&gt;&ndash;&gt;-->
+<!--  <a-sphere position="0 2 -5" radius="1.25" color="#EF2D5E"></a-sphere>&ndash;&gt;&ndash;&gt;-->
+<!--  <a-cylinder position="1 0.75 -3" radius="0.5" height="1.5" color="#FFC65D"></a-cylinder>&ndash;&gt;-->
+<!--  <a-plane position="0 0 -4" rotation="-90 0 0" width="4" height="4" color="#666789"></a-plane>a-plane&ndash;&gt;-->
+<!--  <a-sky color="#ECE00C" scr="images/2233.jpg"></a-sky>-->
+<!--</a-scene>-->
+
+<canvas id="myCanvas"></canvas>
+<img scr="image/1234.png"></img>
+</body>
+</html>
